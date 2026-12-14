@@ -1,0 +1,4 @@
+- insert:
+    - id: env-wallpaper
+      name: dsh-env-wallpaper
+      config: {}

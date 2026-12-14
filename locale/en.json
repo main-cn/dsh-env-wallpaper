@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Environment wallpaper",
+    "description": "Locates you by public IP (with a manual coordinate override), derives a wallpaper search term from the local weather and day/night state, searches images through dsh-image-hunt, and applies the first usable result as the shell background through dsh-shell-wallpaper, at activation and every 30 minutes.",
+    "detail": "docs/DETAIL.md"
+  }
+}

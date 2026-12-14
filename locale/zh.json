@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "环境壁纸",
+    "description": "先按 IP 自动定位（可用手动经纬度覆盖），再取当地天气和昼夜状态生成壁纸搜索词，通过 dsh-image-hunt 搜图，最后经 dsh-shell-wallpaper 把第一张可用图片设为界面背景。插件启用时立即执行一次，之后每 30 分钟一次。",
+    "detail": "docs/DETAIL.md"
+  }
+}

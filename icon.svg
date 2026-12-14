@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Environment wallpaper">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b3a67"/>
+      <stop offset="1" stop-color="#6c5ce7"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#sky)"/>
+  <circle cx="44" cy="20" r="8" fill="#ffeaa7"/>
+  <path d="M20 45a8 8 0 0 1 .7-15.9 11 11 0 0 1 20.7 3.2A7 7 0 0 1 44 45z" fill="#fdfdff" opacity="0.95"/>
+</svg>
